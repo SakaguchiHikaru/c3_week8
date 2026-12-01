@@ -2,6 +2,6 @@
 
 int main(void)
 {
-    printf("Hello, git!\n");
+    printf("Hello, C lang!\n");
     return 0;
 }
