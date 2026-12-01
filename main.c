@@ -2,6 +2,6 @@
 
 int main(void)
 {
-    printf("Hello, github!\n");
+    printf("Hello, linux!\n");
     return 0;
 }
